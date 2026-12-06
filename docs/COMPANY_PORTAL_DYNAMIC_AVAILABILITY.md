@@ -10,7 +10,7 @@ This feature adds dynamic display of available autos and area pin codes in the c
 ### 1. Backend Changes
 
 #### A. New API Endpoint: `GET /autos/available/count`
-**File:** [backend/src/controllers/autoController.js](backend/src/controllers/autoController.js)
+**File:** [backend/src/controllers/autoController.js](../backend/src/controllers/autoController.js)
 
 Added new controller function `getAvailableAutosCount()` that:
 - Accepts query parameters: `area_id`, `start_date`, `end_date` (all required)
@@ -28,7 +28,7 @@ Added new controller function `getAvailableAutosCount()` that:
 ```
 
 #### B. Route Registration
-**File:** [backend/src/routes/autoRoutes.js](backend/src/routes/autoRoutes.js)
+**File:** [backend/src/routes/autoRoutes.js](../backend/src/routes/autoRoutes.js)
 
 Added route (placed before `/:id` route to prevent matching):
 ```javascript
@@ -38,7 +38,7 @@ router.get('/available/count', autoController.getAvailableAutosCount);
 ### 2. Frontend Changes
 
 #### A. API Service Update
-**File:** [frontend/src/services/api.js](frontend/src/services/api.js)
+**File:** [frontend/src/services/api.js](../frontend/src/services/api.js)
 
 Added new service method to `autoService`:
 ```javascript
@@ -48,7 +48,7 @@ getAvailableCount: (areaId, startDate, endDate) => api.get('/autos/available/cou
 ```
 
 #### B. Company Portal Dashboard Page
-**File:** [frontend/src/pages/CompanyDashboardPage.jsx](frontend/src/pages/CompanyDashboardPage.jsx)
+**File:** [frontend/src/pages/CompanyDashboardPage.jsx](../frontend/src/pages/CompanyDashboardPage.jsx)
 
 **New State Variables:**
 - `availableAutosCount`: Stores the count of available autos

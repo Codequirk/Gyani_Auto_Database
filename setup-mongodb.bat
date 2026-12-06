@@ -125,7 +125,7 @@ echo   Password: Test1234
 echo.
 echo [DOCUMENTATION]
 echo   - Main Guide: README.md
-echo   - Setup Guide: MONGODB_SETUP_GUIDE.md
-echo   - API Reference: RUNBOOK.md
+echo   - Setup Guide: docs/MONGODB_SETUP_GUIDE.md
+echo   - API Reference: docs/RUNBOOK.md
 echo.
 pause

@@ -112,9 +112,9 @@ Write-Host "  3. Open http://localhost:3000"
 Write-Host "  4. Login with: pragna@company.com / Test1234"
 Write-Host ""
 Write-Host "Documentation:" -ForegroundColor Cyan
-Write-Host "  - START_HERE.md - Quick overview"
-Write-Host "  - QUICK_REFERENCE.md - Common commands"
-Write-Host "  - MONGODB_SETUP_GUIDE.md - Detailed reference"
+Write-Host "  - docs/START_HERE.md - Quick overview"
+Write-Host "  - docs/QUICK_REFERENCE.md - Common commands"
+Write-Host "  - docs/MONGODB_SETUP_GUIDE.md - Detailed reference"
 Write-Host ""
 
 Read-Host "Press Enter to exit"

@@ -20,7 +20,9 @@ npm run dev
 # Login: pragna@company.com / Test1234
 ```
 
-**For detailed setup:** See [MONGODB_SETUP_GUIDE.md](MONGODB_SETUP_GUIDE.md)
+**For detailed setup:** See [MONGODB_SETUP_GUIDE.md](docs/MONGODB_SETUP_GUIDE.md)
+
+**All other guides and dev notes** live in [`docs/`](docs/) — start with [DOCUMENTATION_INDEX.md](docs/DOCUMENTATION_INDEX.md).
 
 ## Features
 
